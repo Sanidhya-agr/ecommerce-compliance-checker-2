@@ -1,0 +1,26 @@
+{
+  "url": "https://www.amazon.in/Kurkure-Namkeen-Masala-Munch-50g/dp/B0186XLBWS/ref=lp_4859751031_1_1?pf_rd_p=9e034799-55e2-4ab2-b0d0-eb42f95b2d05&pf_rd_r=95QX4PQ5C720G62KJYVZ&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&th=1",
+  "timestamp": "2025-09-18T10:53:53.858560",
+  "compliance_score": 100,
+  "violations": [],
+  "extracted_data": {
+    "mrp": null,
+    "net_quantity": null,
+    "date_of_manufacture": null,
+    "country_of_origin": null,
+    "consumer_care": null,
+    "manufacturer_name": null,
+    "commodity_name": null
+  },
+  "package_type": "retail",
+  "is_exempt": false,
+  "text_files": {
+    "web_text": "data\\extracted_text\\extracted_text_www_amazon_in_20250918_105348.txt",
+    "ocr_text": null
+  },
+  "stats": {
+    "web_text_length": 5020,
+    "images_processed": 0,
+    "total_text_length": 1020
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "declarations": [
+    {
+      "key": "mrp",
+      "patterns": [
+        "mrp\\s*[\\s\\-:]?\\s*rs\\.?\\s*([\\d\\.,]+)",
+        "maximum retail price\\s*[\\s\\-:]?\\s*rs\\.?\\s*([\\d\\.,]+)",
+        "rs\\.?\\s*([\\d\\.,]+)\\s*\\(.*mrp.*\\)",
+        "price\\s*[\\s\\-:]?\\s*rs\\.?\\s*([\\d\\.,]+)",
+        "m\\.?r\\.?p\\.?\\s*[\\s\\-:]?\\s*rs\\.?\\s*([\\d\\.,]+)"
+      ]
+    },
+    {
+      "key": "net_quantity",
+      "patterns": [
+        "net wt\\.?\\s*[\\s\\-:]?\\s*([\\d\\.]+\\s*(g|kg|ml|l))",
+        "net weight\\s*[\\s\\-:]?\\s*([\\d\\.]+\\s*(g|kg|ml|l))",
+        "net content\\s*[\\s\\-:]?\\s*([\\d\\.]+\\s*(g|kg|ml|l))",
+        "net\\s*[\\s\\-:]?\\s*([\\d\\.]+\\s*(g|kg|ml|l))",
+        "weight\\s*[\\s\\-:]?\\s*([\\d\\.]+\\s*(g|kg|ml|l))"
+      ]
+    },
+    {
+      "key": "date_of_manufacture",
+      "patterns": [
+        "mfg date\\s*[\\s\\-:]?\\s*(\\d{2}[/\\.-]\\d{2,4}|\\d{1,2}[/\\.-]\\d{1,2}[/\\.-]\\d{2,4})",
+        "manufacturing date\\s*[\\s\\-:]?\\s*(\\d{2}[/\\.-]\\d{2,4}|\\d{1,2}[/\\.-]\\d{1,2}[/\\.-]\\d{2,4})",
+        "mfd\\s*[\\s\\-:]?\\s*(\\d{2}[/\\.-]\\d{2,4}|\\d{1,2}[/\\.-]\\d{1,2}[/\\.-]\\d{2,4})",
+        "date of manufacture\\s*[\\s\\-:]?\\s*(\\d{2}[/\\.-]\\d{2,4}|\\d{1,2}[/\\.-]\\d{1,2}[/\\.-]\\d{2,4})",
+        "manufactured on\\s*[\\s\\-:]?\\s*(\\d{2}[/\\.-]\\d{2,4}|\\d{1,2}[/\\.-]\\d{1,2}[/\\.-]\\d{2,4})"
+      ]
+    },
+    {
+      "key": "country_of_origin",
+      "patterns": [
+        "country of origin\\s*[\\s\\-:]?\\s*(\\w+(\\s+\\w+)*)",
+        "made in\\s+(\\w+(\\s+\\w+)*)",
+        "manufactured in\\s+(\\w+(\\s+\\w+)*)",
+        "origin\\s*[\\s\\-:]?\\s*(\\w+(\\s+\\w+)*)",
+        "product of\\s+(\\w+(\\s+\\w+)*)"
+      ]
+    },
+    {
+      "key": "consumer_care",
+      "patterns": [
+        "consumer care\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "customer care\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "complaints\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "contact\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "helpline\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "phone\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "email\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "customer service\\s*[\\s\\-:]?\\s*([^\\n]+)"
+      ]
+    },
+    {
+      "key": "manufacturer_name",
+      "patterns": [
+        "manufactured by\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "mfd by\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "manufacturer\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "produced by\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "made by\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "company\\s*[\\s\\-:]?\\s*([^\\n]+)"
+      ]
+    },
+    {
+      "key": "commodity_name",
+      "patterns": [
+        "name of commodity\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "product name\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "commodity\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "contains\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "item\\s*[\\s\\-:]?\\s*([^\\n]+)",
+        "description\\s*[\\s\\-:]?\\s*([^\\n]+)"
+      ]
+    }
+  ],
+  "exemptions": [
+    "cement.*50\\s*kg",
+    "fertilizer.*50\\s*kg",
+    "industrial.*consumer",
+    "institutional.*consumer",
+    "bulk.*package",
+    "wholesale.*package"
+  ]
+}

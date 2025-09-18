@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <div class="hero">
+        <h1>Automated Compliance Checker</h1>
+        <p>Check Legal Metrology Declarations on E-Commerce Platforms</p>
+    </div>
+
+    <div class="check-form">
+        <h2>Check Product Compliance</h2>
+        
+        {% if error %}
+        <div class="error-message">
+            {{ error }}
+        </div>
+        {% endif %}
+        
+        <form action="{{ url_for('check_compliance') }}" method="POST" id="complianceForm">
+            <div class="form-group">
+                <label for="url">Product URL:</label>
+                <input type="url" id="url" name="url" required 
+                       placeholder="https://www.amazon.in/product..." 
+                       value="{{ request.args.get('url', '') }}">
+            </div>
+            
+            <div class="form-group">
+                <label for="package_type">Package Type:</label>
+                <select id="package_type" name="package_type">
+                    <option value="retail">Retail Package</option>
+                    <option value="wholesale">Wholesale Package</option>
+                    <option value="industrial">Industrial/Institutional</option>
+                </select>
+            </div>
+            
+            <button type="submit" class="btn-primary" id="submitBtn">
+                Check Compliance
+            </button>
+        </form>
+    </div>
+
+    <div class="features">
+        <h2>Supported E-commerce Platforms</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>Amazon India</h3>
+                <p>amazon.in product pages</p>
+            </div>
+            <div class="feature-card">
+                <h3>Flipkart</h3>
+                <p>flipkart.com product pages</p>
+            </div>
+            <div class="feature-card">
+                <h3>BigBasket</h3>
+                <p>bigbasket.com product pages</p>
+            </div>
+            <div class="feature-card">
+                <h3>Other Platforms</h3>
+                <p>Generic web page support</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="quick-links">
+        <h2>Quick Test URLs</h2>
+        <div class="quick-link-grid">
+            <a href="/check/www.amazon.in/Kurkure-Namkeen-Masala-Munch-50g/dp/B0186XLBWS" class="quick-link">
+                Kurkure Masala Munch
+            </a>
+            <a href="/?url=https://www.amazon.in/Amazon-Brand-Vedaka-Peanuts-Pink/dp/B07KXGFGSS" class="quick-link">
+                Amazon Vedaka Peanuts
+            </a>
+            <a href="/check/www.flipkart.com/example-product" class="quick-link">
+                Flipkart Example
+            </a>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('complianceForm');
+    const submitBtn = document.getElementById('submitBtn');
+    
+    form.addEventListener('submit', function() {
+        submitBtn.innerHTML = 'Checking Compliance...';
+        submitBtn.disabled = true;
+    });
+    
+    // Auto-detect platform from URL
+    const urlInput = document.getElementById('url');
+    urlInput.addEventListener('blur', function() {
+        const url = this.value.toLowerCase();
+        if (url.includes('amazon.')) {
+            console.log('Amazon product detected');
+        } else if (url.includes('flipkart.')) {
+            console.log('Flipkart product detected');
+        } else if (url.includes('bigbasket.')) {
+            console.log('BigBasket product detected');
+        }
+    });
+});
+</script>
+{% endblock %}

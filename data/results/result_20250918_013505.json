@@ -1,0 +1,30 @@
+{
+  "url": "https://www.flipkart.com/example-product",
+  "timestamp": "2025-09-18T01:35:05.807719",
+  "compliance_score": 85,
+  "violations": [
+    "Missing manufacturer address",
+    "Invalid date format"
+  ],
+  "extracted_data": {
+    "manufacturer_name": "Sample Manufacturer",
+    "commodity_name": "Sample Product",
+    "net_quantity": "100g",
+    "mrp": "Rs. 50.00",
+    "date_of_manufacture": "01/2025",
+    "country_of_origin": "India",
+    "consumer_care": "contact@example.com, 1800-000-0000"
+  },
+  "package_type": "retail",
+  "is_exempt": false,
+  "error": null,
+  "text_files": {
+    "web_text": "data/extracted_text/mock_web_text.txt",
+    "ocr_text": "data/extracted_text/mock_ocr_text.txt"
+  },
+  "stats": {
+    "web_text_length": 1200,
+    "images_processed": 1,
+    "total_text_length": 1500
+  }
+}

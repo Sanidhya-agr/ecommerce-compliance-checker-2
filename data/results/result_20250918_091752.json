@@ -1,0 +1,30 @@
+{
+  "url": "https://www.amazon.in/Amazon-Brand-Vedaka-Roasting-Cooking/dp/B07F91MQSZ/ref=sr_1_2_sspa?adgrpid=58380291545&dib=eyJ2IjoiMSJ9.6tmmwFFQDeXjlrf8vIlvmipr4ooEDvKHx6HXKfkOEbwY9Px8TCVLZkoTsT1tdpjabGvNNitPtYdR-YiB1mLhlU_blfHwWY8kd-DHf3W988qrcBVoYX7WdMSpWmptn2tH7hwf3gCbIIl9FgpeaedRhk6NEIMxrlo9V48HiHK-qBdKQXVGvYGPSPkLD1wVHlUTfmH4IeTlHWjLTKixK4P4ojn4Ma4sxlEpsbAm2AXK-TGLN89N4r8urRoY6yhx8fOQfzg9_S73qmlVbLscNGxik6c2UYOhw2lBBGyveMCmfdg.Y_aJw3pMewPyBH45j1hA6B2WmuhGZ-mOaRS9Rtsbeb8&dib_tag=se&ext_vrnc=hi&hvadid=763309667038&hvdev=c&hvlocphy=9061776&hvnetw=g&hvqmt=e&hvrand=4848200529281216427&hvtargid=kwd-385211614265&hydadcr=17883_2409519&keywords=amazon+pantry%27&mcid=19271feabe393ef19dadcfdc917d9dab&qid=1758167260&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1",
+  "timestamp": "2025-09-18T09:17:52.167974",
+  "compliance_score": 85,
+  "violations": [
+    "Missing manufacturer address",
+    "Invalid date format"
+  ],
+  "extracted_data": {
+    "manufacturer_name": "Sample Manufacturer",
+    "commodity_name": "Sample Product",
+    "net_quantity": "100g",
+    "mrp": "Rs. 50.00",
+    "date_of_manufacture": "01/2025",
+    "country_of_origin": "India",
+    "consumer_care": "contact@example.com, 1800-000-0000"
+  },
+  "package_type": "retail",
+  "is_exempt": false,
+  "error": null,
+  "text_files": {
+    "web_text": "data/extracted_text/mock_web_text.txt",
+    "ocr_text": "data/extracted_text/mock_ocr_text.txt"
+  },
+  "stats": {
+    "web_text_length": 1200,
+    "images_processed": 1,
+    "total_text_length": 1500
+  }
+}

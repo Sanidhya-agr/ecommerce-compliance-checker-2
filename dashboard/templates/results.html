@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <div class="result-header">
+        <h1>Compliance Check Results</h1>
+        <div class="compliance-score">
+            <div class="score-circle {% if result.compliance_score >= 80 %}score-high{% elif result.compliance_score >= 60 %}score-medium{% else %}score-low{% endif %}">
+                {{ result.compliance_score }}%
+            </div>
+            <p class="score-label">Compliance Score</p>
+        </div>
+    </div>
+
+    <div class="result-details">
+        <div class="detail-card">
+            <h3>Product Information</h3>
+            <p><strong>URL:</strong> {{ result.url }}</p>
+            <p><strong>Checked:</strong> {{ result.timestamp }}</p>
+            <p><strong>Package Type:</strong> {{ result.package_type|upper }}</p>
+            {% if result.is_exempt %}
+            <p class="exempt-notice">This package is exempt from certain retail requirements</p>
+            {% endif %}
+        </div>
+
+        <div class="detail-card">
+            <h3>Extracted Declarations</h3>
+            <div class="declarations-grid">
+                {% for key, value in result.extracted_data.items() %}
+                <div class="declaration-item">
+                    <strong>{{ key|replace('_', ' ')|title }}:</strong> {{ value }}
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        {% if result.violations %}
+        <div class="detail-card violation-card">
+            <h3>Compliance Violations ({{ result.violations|length }})</h3>
+            <ul class="violation-list">
+                {% for violation in result.violations %}
+                <li>{{ violation }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% else %}
+        <div class="detail-card success-card">
+            <h3>✅ Compliance Status</h3>
+            <p>No violations found. This product complies with Legal Metrology Rules 2011.</p>
+        </div>
+        {% endif %}
+
+        <div class="detail-card">
+            <h3>Legal Metrology Rules Reference</h3>
+            <p>The following declarations are required on retail packages:</p>
+            <ul>
+                <li>Manufacturer name and address</li>
+                <li>Commodity name</li>
+                <li>Net quantity with proper units</li>
+                <li>Maximum Retail Price (MRP) inclusive of all taxes</li>
+                <li>Month and year of manufacture/packing/import</li>
+                <li>Country of origin</li>
+                <li>Consumer care details</li>
+            </ul>
+            <p class="legal-reference">As per Legal Metrology (Packaged Commodities) Rules, 2011</p>
+        </div>
+    </div>
+
+    <div class="action-buttons">
+        <a href="{{ url_for('index') }}" class="btn-secondary">Check Another Product</a>
+        <button onclick="window.print()" class="btn-primary">Print Report</button>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <div class="result-header">
+        <h1>Compliance Check Details</h1>
+        <a href="{{ url_for('results_list') }}" class="btn btn-secondary">Back to Results</a>
+    </div>
+
+    <div class="result-details">
+        <div class="detail-card">
+            <h3>Product Information</h3>
+            <p><strong>URL:</strong> {{ result.url }}</p>
+            <p><strong>Checked:</strong> {{ result.timestamp }}</p>
+            <p><strong>Package Type:</strong> {{ result.package_type|upper }}</p>
+            {% if result.is_exempt %}
+            <p class="exempt-notice">This package is exempt from certain retail requirements</p>
+            {% endif %}
+        </div>
+
+        <div class="detail-card">
+            <h3>Compliance Score</h3>
+            <div class="score-circle score-{{ 'high' if result.compliance_score >= 80 else 'medium' if result.compliance_score >= 60 else 'low' }}">
+                {{ result.compliance_score }}%
+            </div>
+            <p class="score-label">Overall Compliance</p>
+        </div>
+
+        {% if result.violations %}
+        <div class="detail-card violation-card">
+            <h3>Compliance Violations ({{ result.violations|length }})</h3>
+            <ul class="violation-list">
+                {% for violation in result.violations %}
+                <li>{{ violation }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+        {% else %}
+        <div class="detail-card success-card">
+            <h3>✅ Compliance Status</h3>
+            <p>No violations found. This product complies with Legal Metrology Rules 2011.</p>
+        </div>
+        {% endif %}
+
+        <div class="detail-card">
+            <h3>Extracted Declarations</h3>
+            <div class="declarations-grid">
+                {% for key, value in result.extracted_data.items() %}
+                <div class="declaration-item">
+                    <strong>{{ key|replace('_', ' ')|title }}:</strong> {{ value }}
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

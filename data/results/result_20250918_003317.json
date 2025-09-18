@@ -1,0 +1,21 @@
+{
+  "url": "https://www.amazon.in/dp/B0DKJVMD1Q/ref=sspa_dk_detail_4?pd_rd_i=B0DKJVMD1Q&pd_rd_w=aUJsF&content-id=amzn1.sym.67d3dec9-3503-44a1-a945-e969d04cca69&pf_rd_p=67d3dec9-3503-44a1-a945-e969d04cca69&pf_rd_r=5KSM9Q9HDJP6V4ZC3GM0&pd_rd_wg=9e2BZ&pd_rd_r=ca5f3e04-f0a9-44e2-a739-8d668d9d59ca&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWxfdGhlbWF0aWM&th=1",
+  "timestamp": "2025-09-18T00:33:17.262794",
+  "compliance_score": 85,
+  "violations": [
+    "Missing manufacturer address",
+    "Invalid date format"
+  ],
+  "extracted_data": {
+    "manufacturer_name": "Sample Manufacturer",
+    "commodity_name": "Sample Product",
+    "net_quantity": "100g",
+    "mrp": "Rs. 50.00",
+    "date_of_manufacture": "01/2025",
+    "country_of_origin": "India",
+    "consumer_care": "contact@example.com, 1800-000-0000"
+  },
+  "package_type": "retail",
+  "is_exempt": false,
+  "error": null
+}

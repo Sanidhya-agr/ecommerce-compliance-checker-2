@@ -1,0 +1,20 @@
+{
+  "url": "https://www.amazon.in/Amazon-Brand-Vedaka-Peanuts-Pink/dp/B07KXGFGSS?th=1",
+  "timestamp": "2025-09-18T00:23:16.127584",
+  "compliance_score": 85,
+  "violations": [
+    "Missing manufacturer address",
+    "Invalid date format"
+  ],
+  "extracted_data": {
+    "manufacturer_name": "Pepsico India",
+    "commodity_name": "Kurkure Masala Munch",
+    "net_quantity": "50g",
+    "mrp": "Rs. 20.00",
+    "date_of_manufacture": "10/2025",
+    "country_of_origin": "India",
+    "consumer_care": "consumer.relations@pepsico.com, 1800-123-4567"
+  },
+  "package_type": "retail",
+  "is_exempt": false
+}

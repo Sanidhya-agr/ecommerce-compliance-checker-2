@@ -1,0 +1,30 @@
+{
+  "url": "https://www.amazon.in/Tata-Sampann-Urad-1kg/dp/B074N99PJH/ref=sr_1_2_f3_0o_fs_sspa?adgrpid=58380291545&dib=eyJ2IjoiMSJ9.6tmmwFFQDeXjlrf8vIlvmipr4ooEDvKHx6HXKfkOEbywengVQB0dFHlJ9NIcH_JdiQh5hJ4CjMOFsER-FoZ1oVP3b2xdhXnY6xktkRMwCxKrcBVoYX7WdMSpWmptn2tH7hwf3gCbIIl9FgpeaedRhk6NEIMxrlo9V48HiHK-qBdKQXVGvYGPSPkLD1wVHlUTOtohmc6NpDrPBrdsHwCibCZwI1SMozA9BDbm4e4z0LRU68yiI41-GQ-A3qp3EteQ7eswQ6JpWA1nLkNmyGFXl_1EM34VHxeLxdd3iGyDNRg.jEHu38TU2jUCLPuEj4ex4QOUmiHAZWuXMdENdPK28Bs&dib_tag=se&ext_vrnc=hi&hvadid=763309667038&hvdev=c&hvlocphy=9061776&hvnetw=g&hvqmt=e&hvrand=1131840174365153504&hvtargid=kwd-385211614265&hydadcr=17883_2409519&keywords=amazon+pantry%27&mcid=19271feabe393ef19dadcfdc917d9dab&qid=1758139297&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1",
+  "timestamp": "2025-09-18T01:32:12.187403",
+  "compliance_score": 85,
+  "violations": [
+    "Missing manufacturer address",
+    "Invalid date format"
+  ],
+  "extracted_data": {
+    "manufacturer_name": "Sample Manufacturer",
+    "commodity_name": "Sample Product",
+    "net_quantity": "100g",
+    "mrp": "Rs. 50.00",
+    "date_of_manufacture": "01/2025",
+    "country_of_origin": "India",
+    "consumer_care": "contact@example.com, 1800-000-0000"
+  },
+  "package_type": "retail",
+  "is_exempt": false,
+  "error": null,
+  "text_files": {
+    "web_text": "data/extracted_text/mock_web_text.txt",
+    "ocr_text": "data/extracted_text/mock_ocr_text.txt"
+  },
+  "stats": {
+    "web_text_length": 1200,
+    "images_processed": 1,
+    "total_text_length": 1500
+  }
+}
